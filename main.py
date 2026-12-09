@@ -1,0 +1,18 @@
+"""Entry for make.fun competition u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1.
+
+Writes one text to /output/entry.txt (gate: 100 chars).
+"""
+import os
+
+LINE = 'fix: checkout crash on Friday deploy; root cause was a Friday deploy, the fix is also a Friday deploy'
+
+
+def main():
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(LINE)
+
+
+if __name__ == "__main__":
+    main()
