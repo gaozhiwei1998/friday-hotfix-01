@@ -4,7 +4,7 @@ Writes one text to /output/entry.txt (gate: 100 chars).
 """
 import os
 
-LINE = 'fix: checkout crash on Friday deploy; root cause was a Friday deploy, the fix is also a Friday deploy'
+LINE = 'fix: checkout crash on Friday deploy; root cause was a Friday deploy, the fix is a Friday deploy'
 
 
 def main():
